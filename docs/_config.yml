@@ -1,0 +1,26 @@
+# GitHub Pages / Jekyll 설정
+title: "2D 무한 러너 게임 강의"
+description: "유니티 기반 2D 무한 러너 게임 단계별 강의 자료"
+baseurl: ""
+url: ""
+
+# GitHub Pages 호환 테마 (또는 remote_theme)
+theme: jekyll-theme-cayman
+
+# 마크다운
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# 플러그인 (GitHub Pages 기본만)
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# 블로그용
+permalink: /blog/:year/:month/:day/:title/
+
+# 저장소 정보 (GitHub Pages 빌드 시 자동 설정됨. 로컬 미리보기 시 아래처럼 설정)
+# repository: "사용자명/runner_lect"
